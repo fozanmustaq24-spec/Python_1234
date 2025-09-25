@@ -1,0 +1,9 @@
+# Read two integers from user
+start = int(input())
+end = int(input())
+
+# Calculate the sum of the range (inclusive)
+range_sum = sum(range(start, end + 1))
+
+# Print the output in the required format
+print(f"The sum of Range value from {start} to {end} is {float(range_sum)}")
